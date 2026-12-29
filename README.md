@@ -74,14 +74,26 @@ I work at the intersection of process automation and web development. Most of wh
 
 ---
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AlvaroPauczQuevedo&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlvaroPauczQuevedo&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+</p>
+
+---
+
 ## 📌 Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | [**ReviewHub**](https://github.com/AlvaroPauczQuevedo/reviewhub-prototipo) | Multi-tenant SaaS platform for managing Google Business Profile reviews. AI-powered sentiment analysis drafts the replies; a human approves them before they go live. | `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` |
 | [**HITS Monitor**](https://github.com/AlvaroPauczQuevedo/Automatizar-Processos---Disponibilidade) | RPA bot that pulls occupancy and availability data from the HITS hotel management system and distributes it as Excel/PDF/CSV reports, email digests and a live dashboard. Running in daily production use. | `Python` `Playwright` `Dash/Flask` `APScheduler` |
-| [**Scheduled Shutdown**](https://github.com/AlvaroPauczQuevedo/Desligamento-Agendavel) | Script that automatically shuts down every configured machine on a schedule, triggered through Windows Task Scheduler. | `PowerShell` |
-| [**Quevedinha Jeans**](https://github.com/AlvaroPauczQuevedo/Loja-de-Roupas---Quevedinha-Jeans) | Front end for a clothing store. A study project focused on layout and styling. | `HTML` `CSS` |
+| **Central de Automações** | Internal Python system that automates the reservation desk of a hotel chain: reads booking emails and enters them in the PMS with Playwright RPA, cross-checks channel manager bookings against the PMS, collects occupancy, revenue and pending credit, monitors competitor rates, all in one Flask web portal with login, per-module access and audit log. In daily production use since Oct 2026. | `Python` `Playwright` `Flask` `SQLite` `pytest` |
+| **SIG Hotéis** | Multi-tenant SaaS for hotel chain procurement, finance and inventory: requisitions, quotes, purchase orders with approval levels, NF-e invoice import, stock with expiry dates (FEFO), transfers between units, accounts payable and reports. Being built in phases with a pilot hotel chain. | `TypeScript` `Fastify` `PostgreSQL` `React` `Vitest` |
 
 ---
 

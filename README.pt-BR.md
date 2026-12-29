@@ -68,14 +68,26 @@
 
 ---
 
+## 📊 Estatísticas
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AlvaroPauczQuevedo&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlvaroPauczQuevedo&theme=tokyo-night&hide_border=true" alt="Gráfico de contribuições" />
+</p>
+
+---
+
 ## 📌 Projetos em destaque
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
 | [**ReviewHub**](https://github.com/AlvaroPauczQuevedo/reviewhub-prototipo) | Plataforma SaaS multi-tenant para gestão de avaliações do Google Business Profile, com análise de sentimento por IA e aprovação humana das respostas. | `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` |
 | [**HITS Monitor**](https://github.com/AlvaroPauczQuevedo/Automatizar-Processos---Disponibilidade) | RPA que extrai dados de ocupação e disponibilidade do sistema hoteleiro HITS e distribui relatórios em Excel/PDF/CSV, e-mail e dashboard em tempo real. | `Python` `Playwright` `Dash/Flask` `APScheduler` |
-| [**Desligamento Agendável**](https://github.com/AlvaroPauczQuevedo/Desligamento-Agendavel) | Script que faz o desligamento automático de todos os computadores configurados via Agendador de Tarefas. | `PowerShell` |
-| [**Quevedinha Jeans**](https://github.com/AlvaroPauczQuevedo/Loja-de-Roupas---Quevedinha-Jeans) | Front-end de loja de roupas, projeto de estudo focado em layout e estilização. | `HTML` `CSS` |
+| **Central de Automações** | Sistema interno em Python que automatiza a central de reservas de uma rede hoteleira: lê e-mails de reserva e os lança no PMS com RPA em Playwright, confere as reservas do channel manager com o PMS, coleta ocupação, receita e créditos pendentes e monitora tarifas de concorrentes, tudo em um único portal web em Flask com login, acesso por módulo e log de auditoria. Em uso diário em produção desde outubro de 2026. | `Python` `Playwright` `Flask` `SQLite` `pytest` |
+| **SIG Hotéis** | SaaS multi-tenant de compras, financeiro e estoque para redes hoteleiras: requisições, cotações, pedidos de compra com níveis de aprovação, importação de NF-e, estoque com controle de validade (FEFO), transferências entre unidades, contas a pagar e relatórios. Em construção por fases, com uma rede hoteleira piloto. | `TypeScript` `Fastify` `PostgreSQL` `React` `Vitest` |
 
 ---
 
