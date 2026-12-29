@@ -74,14 +74,33 @@ I work at the intersection of process automation and web development. Most of wh
 
 ---
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlvaroPauczQuevedo&theme=tokyonight" height="165" alt="Top languages by repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AlvaroPauczQuevedo&theme=tokyonight" height="165" alt="Top languages by commit" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AlvaroPauczQuevedo&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlvaroPauczQuevedo&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+</p>
+
+---
+
 ## 📌 Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | [**ReviewHub**](https://github.com/AlvaroPauczQuevedo/reviewhub-prototipo) | Multi-tenant SaaS platform for managing Google Business Profile reviews. AI-powered sentiment analysis drafts the replies; a human approves them before they go live. | `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` |
 | [**HITS Monitor**](https://github.com/AlvaroPauczQuevedo/Automatizar-Processos---Disponibilidade) | RPA bot that pulls occupancy and availability data from the HITS hotel management system and distributes it as Excel/PDF/CSV reports, email digests and a live dashboard. Running in daily production use. | `Python` `Playwright` `Dash/Flask` `APScheduler` |
-| [**Scheduled Shutdown**](https://github.com/AlvaroPauczQuevedo/Desligamento-Agendavel) | Script that automatically shuts down every configured machine on a schedule, triggered through Windows Task Scheduler. | `PowerShell` |
-| [**Quevedinha Jeans**](https://github.com/AlvaroPauczQuevedo/Loja-de-Roupas---Quevedinha-Jeans) | Front end for a clothing store. A study project focused on layout and styling. | `HTML` `CSS` |
+| **Automation Hub** 🔒 | Internal portal that automates a hotel network's reservations office. RPA bots read reservation emails and enter them into the PMS, reconcile channel manager bookings against the PMS, collect occupancy and revenue, and track competitor rates, all in one web portal with login, per-module access and an audit trail. In daily production use. | `Python` `Flask` `Playwright` `SQLite` `pytest` |
+| **SIG Hotéis** 🔒 | Multi-tenant SaaS for hotel procurement, finance and inventory: purchase requests, supplier quotes, purchase orders with approval tiers, NF-e (Brazilian e-invoice) import, inventory with expiry dates (FEFO), transfers between properties, accounts payable and reports. | `TypeScript` `Fastify` `PostgreSQL` `React` |
+
+🔒 Built at work. The source code is private, so these are described here without a link.
 
 ---
 
