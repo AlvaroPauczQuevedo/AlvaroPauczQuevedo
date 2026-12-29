@@ -68,14 +68,33 @@
 
 ---
 
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlvaroPauczQuevedo&theme=tokyonight" height="165" alt="Linguagens por repositório" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AlvaroPauczQuevedo&theme=tokyonight" height="165" alt="Linguagens por commit" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AlvaroPauczQuevedo&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlvaroPauczQuevedo&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Gráfico de contribuições" />
+</p>
+
+---
+
 ## 📌 Projetos em destaque
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
 | [**ReviewHub**](https://github.com/AlvaroPauczQuevedo/reviewhub-prototipo) | Plataforma SaaS multi-tenant para gestão de avaliações do Google Business Profile, com análise de sentimento por IA e aprovação humana das respostas. | `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` |
 | [**HITS Monitor**](https://github.com/AlvaroPauczQuevedo/Automatizar-Processos---Disponibilidade) | RPA que extrai dados de ocupação e disponibilidade do sistema hoteleiro HITS e distribui relatórios em Excel/PDF/CSV, e-mail e dashboard em tempo real. | `Python` `Playwright` `Dash/Flask` `APScheduler` |
-| [**Desligamento Agendável**](https://github.com/AlvaroPauczQuevedo/Desligamento-Agendavel) | Script que faz o desligamento automático de todos os computadores configurados via Agendador de Tarefas. | `PowerShell` |
-| [**Quevedinha Jeans**](https://github.com/AlvaroPauczQuevedo/Loja-de-Roupas---Quevedinha-Jeans) | Front-end de loja de roupas, projeto de estudo focado em layout e estilização. | `HTML` `CSS` |
+| **Central de Automações** 🔒 | Portal interno que automatiza a central de reservas de uma rede hoteleira. Robôs de RPA leem os e-mails de reserva e cadastram no PMS, conferem as reservas do channel manager com o PMS, coletam ocupação e receita e monitoram tarifas de concorrentes, tudo num portal web com login, acesso por módulo e auditoria. Em uso diário. | `Python` `Flask` `Playwright` `SQLite` `pytest` |
+| **SIG Hotéis** 🔒 | SaaS multi-cliente de compras, financeiro e estoque para redes hoteleiras: requisição, cotação com fornecedores, pedido com aprovação por alçada, importação de NF-e, estoque com validade (FEFO), transferências entre unidades, contas a pagar e relatórios. | `TypeScript` `Fastify` `PostgreSQL` `React` |
+
+🔒 Feitos no trabalho. O código é privado, por isso aparecem aqui só com a descrição.
 
 ---
 
