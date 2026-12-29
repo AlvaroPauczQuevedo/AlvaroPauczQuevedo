@@ -32,7 +32,7 @@ I work at the intersection of process automation and web development. Most of wh
 - 🤖 I build **RPA bots** that extract, process and distribute operational data
 - 🌐 I develop full stack web applications with **TypeScript**, **React/Next.js** and **NestJS**
 - 🐍 I use **Python** for scraping, automated reporting and dashboards
-- 🎓 Technical diploma in Systems Development from SENAC-RS, a technical course integrated with high school
+- 🎓 Technical diploma in Systems Development (SENAC-RS), integrated with high school
 - 🌍 Based in Brazil · **Open to relocation and visa sponsorship**
 - 🗣️ Portuguese (native) · English (working on it, currently intermediate)
 
