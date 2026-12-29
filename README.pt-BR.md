@@ -29,11 +29,11 @@
 ## 🚀 Sobre mim
 
 - 💼 Project Manager na [**Vorix**](https://www.vorix.com.br/) — automação RPA, IA e software sob medida
-- 🏨 Trabalho com **automação de processos** na Rede Tri Hotéis
+- 🏨 Desenvolvedor de Sistemas Júnior na Rede Tri Hotéis, grupo hoteleiro brasileiro, com foco em **automação de processos**
 - 🤖 Construo robôs de **RPA** que extraem, tratam e distribuem dados operacionais
 - 🌐 Desenvolvo aplicações web full stack com **TypeScript**, **React/Next.js** e **NestJS**
 - 🐍 Uso **Python** para scraping, relatórios automatizados e dashboards
-- 🎓 Técnico em Análise e Desenvolvimento de Sistemas
+- 🎓 Técnico em Desenvolvimento de Sistemas pelo SENAC-RS, integrado ao ensino médio
 - ⚡ Gosto de resolver problemas chatos e repetitivos com scripts que rodam sozinhos
 
 ---
